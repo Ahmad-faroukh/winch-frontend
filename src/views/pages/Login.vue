@@ -86,7 +86,7 @@ export default {
                     .then((response) => {
                         localStorage.setItem('user', JSON.stringify(response.data.payload.user))
                         localStorage.setItem('token', response.data.payload.access_token)
-                        this.$router.push('/')
+                        this.$router.push('/cp')
                     })
                     .catch((errors) => {
                         console.log(errors)

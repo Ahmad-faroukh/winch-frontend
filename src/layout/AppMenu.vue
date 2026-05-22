@@ -10,14 +10,9 @@ const model = ref([
         to: '/pages',
         items: [
             {
-                label: 'Payroll Page',
+                label: 'Orders',
                 icon: 'pi pi-history',
-                to: '/payrolls'
-            },
-            {
-                label: 'Driver Mapping',
-                icon: 'pi pi-id-card',
-                to: '/limo-drivers'
+                to: '/orders'
             },
         ]
     },

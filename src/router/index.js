@@ -4,22 +4,27 @@ import {createRouter, createWebHistory} from 'vue-router';
 const router = createRouter({
     history: createWebHistory(),
     routes: [
-        // {
-        //     path: '/',
-        //     component: AppLayout,
-        //     children: [
-        //         {
-        //             path: '/test',
-        //             name: 'test',
-        //             component: () => import('../views/pages/test.vue')
-        //         },
-        //     ]
-        // },
+        {
+            path: '/cp',
+            component: AppLayout,
+            children: [
+                {
+                    path: '/orders',
+                    name: 'orders',
+                    component: () => import('../views/pages/Orders.vue')
+                }
+            ]
+        },
         {
             path: '/login',
             name: 'login',
             component: () => import('../views/pages/Login.vue')
         },
+        {
+            path: '/',
+            name: 'addOrder',
+            component: () => import('../views/pages/AddOrder.vue')
+        }
     ]
 });
 
